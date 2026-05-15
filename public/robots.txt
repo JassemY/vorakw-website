@@ -1,0 +1,28 @@
+User-agent: *
+Allow: /
+Allow: /en
+Allow: /ar
+Disallow: /api
+Disallow: /admin
+Disallow: /*.json$
+
+# Specific rules for search engines
+User-agent: Googlebot
+Allow: /
+Allow: /en
+Allow: /ar
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Allow: /en
+Allow: /ar
+Crawl-delay: 0
+
+# Sitemap
+Sitemap: https://rafkuw.com.kw/sitemap.xml
+Sitemap: https://rafkuw.com.kw/sitemap-en.xml
+Sitemap: https://rafkuw.com.kw/sitemap-ar.xml
+
+# Default crawl delay
+Crawl-delay: 1
